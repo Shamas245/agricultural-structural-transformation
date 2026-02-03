@@ -1,7 +1,4 @@
 __pycache__/
 *.py[cod]
 venv/
-*.csv
-data/raw/*
 *.pkl
-.DS_Store
