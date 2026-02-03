@@ -106,8 +106,6 @@ The processed dataset must exist at:
 data/processed/processed_agricultural_data.csv
 ```
 
-> ℹ️ Raw data is excluded from the repository. The processed file is included because it is small and sufficient to reproduce results.
-
 ### Run Analysis
 
 ```bash
